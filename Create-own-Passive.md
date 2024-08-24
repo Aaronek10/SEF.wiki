@@ -91,7 +91,7 @@ PassiveTemplate = {
 (This Passive is in base passives. You don't need to create it.)
 
 ```lua
-IronSkin = {
+PassiveEffects.IronSkin = {
         Icon = "SEF_Icons/endurance.png",
         Desc = "Received damage is reduced by 20%.",
         ServerHooks = {
@@ -111,7 +111,7 @@ IronSkin = {
 #### **Example 2: Creating an Fireborn Passive**
 (This Passive is in base passives. You don't need to create it.)
 ```lua
-Fireborn = {
+PassiveEffects.Fireborn = {
         Icon = "SEF_Icons/bloodlust.png",
         Desc = "You are immune to Fire Damage and it also heals you.",
         ServerHooks = {
