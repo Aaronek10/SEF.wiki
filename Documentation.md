@@ -147,54 +147,6 @@ local timeLeft = player:GetTimeLeft("Stunned")
 local player = Entity(1)
 player:ChangeDuration("Incapacitated", 5)
 ```
-
----
-
-### 10. **`BaseStatAdd(ent, stat, value)`**
-
-- **Description**: Increases a base stat for the entity.
-- **Arguments**:
-  - `ent` *(Entity)*: The entity whose stats will be modified.
-  - `stat` *(string)*: The name of the stat (e.g., `MaxHealth`, `RunSpeed`).
-  - `value` *(number)*: The value to add to the stat.
-- **Usage**:
-
-```lua
--- Example: Increasing a player's max health by 20 points.
-BaseStatAdd(player, "MaxHealth", 20)
-```
-
----
-
-### 11. **`BaseStatRemove(ent, stat, value)`**
-
-- **Description**: Decreases a base stat for the entity.
-- **Arguments**:
-  - `ent` *(Entity)*: The entity whose stats will be modified.
-  - `stat` *(string)*: The name of the stat.
-  - `value` *(number)*: The value to remove from the stat.
-- **Usage**:
-
-```lua
--- Example: Decreasing a player's run speed by 50 units.
-BaseStatRemove(player, "RunSpeed", 50)
-```
-
----
-
-### 12. **`BaseStatReset(ent, stat)`**
-
-- **Description**: Resets a base stat to its default value.
-- **Arguments**:
-  - `ent` *(Entity)*: The entity whose stat will be reset.
-  - `stat` *(string)*: The name of the stat.
-- **Usage**:
-
-```lua
--- Example: Resetting a player's walk speed to its default value.
-BaseStatReset(player, "WalkSpeed")
-```
-
 ---
 
 ### 13. **`ENTITY:AddSEFStacks(effect, amount)`**
@@ -291,6 +243,56 @@ local stacks = player:GetSEFStacks("TempShield")
 ```
 ---
 
+### 💡 BaseStat System 
+
+---
+
+### 10. **`BaseStatAdd(ent, stat, value)`**
+
+- **Description**: Increases a base stat for the entity.
+- **Arguments**:
+  - `ent` *(Entity)*: The entity whose stats will be modified.
+  - `stat` *(string)*: The name of the stat (e.g., `MaxHealth`, `RunSpeed`).
+  - `value` *(number)*: The value to add to the stat.
+- **Usage**:
+
+```lua
+-- Example: Increasing a player's max health by 20 points.
+BaseStatAdd(player, "MaxHealth", 20)
+```
+
+---
+
+### 11. **`BaseStatRemove(ent, stat, value)`**
+
+- **Description**: Decreases a base stat for the entity.
+- **Arguments**:
+  - `ent` *(Entity)*: The entity whose stats will be modified.
+  - `stat` *(string)*: The name of the stat.
+  - `value` *(number)*: The value to remove from the stat.
+- **Usage**:
+
+```lua
+-- Example: Decreasing a player's run speed by 50 units.
+BaseStatRemove(player, "RunSpeed", 50)
+```
+
+---
+
+### 12. **`BaseStatReset(ent, stat)`**
+
+- **Description**: Resets a base stat to its default value.
+- **Arguments**:
+  - `ent` *(Entity)*: The entity whose stat will be reset.
+  - `stat` *(string)*: The name of the stat.
+- **Usage**:
+
+```lua
+-- Example: Resetting a player's walk speed to its default value.
+BaseStatReset(player, "WalkSpeed")
+```
+
+---
 ## 🌐 **Client-Side Functions**
 
 ### 1. **`PLAYERCLIENT:HaveEffect(effectName)`**
