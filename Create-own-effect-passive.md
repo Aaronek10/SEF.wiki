@@ -104,7 +104,8 @@ Template = {
 
 ### 📚 **Examples**
 
-#### **Example 1: Creating a Burning Effect**
+#### **Example 1: Creating a Healing Effect**
+(This effect is included in base effects. You don't need to create it once again.)
 
 ```lua
 Healing = {
