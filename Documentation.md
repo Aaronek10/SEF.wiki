@@ -1,5 +1,3 @@
-Poniżej znajdziesz strukturę dokumentacji dla Twojego addona **Status Effect Framework (SEF)** z podziałem na funkcje serwerowe i klienta, zgodnie z Twoimi wytycznymi.
-
 ---
 
 # 📚 **Status Effect Framework (SEF) Documentation**
