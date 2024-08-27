@@ -19,6 +19,7 @@ Template = {
     EffectBegin = function(ent) end, -- Effect on entity/player, function can be expanded by additional arguments, CALLED ONCE ON BEGINNING
     Effect = function(ent, time) end, -- Effect on entity/player, function can be expanded by additional arguments
     EffectEnd = function(ent) end, -- Effect on entity/player, function can be expanded by additional arguments, CALLED ONCE ON END
+    DisplayFunction = function(ent) end, -- This is clientsided function, allowing all clients to display anykind of particles or system for your effect. It will be executed only on entities having this effect.
     ClientHooks = {
         {
             HookType = "",
